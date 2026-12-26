@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TroonistOS Hata Yardımı</title>
+<style>
+  body{margin:0;background:#000;color:#fff;font:17px/1.6 "Cascadia Code",Consolas,monospace}
+  main{max-width:640px;margin:0 auto;padding:24px 16px 48px}
+  img{display:block;max-width:100%;margin:0 auto 8px}
+  h1{font-size:26px;text-align:center;margin:8px 0 24px;color:#3cb4f0}
+  h2{font-size:19px;margin:32px 0 12px}
+  .kart{border:1px solid #234;border-radius:12px;padding:12px 16px;margin:12px 0;background:#0a0f16}
+  .kart b{color:#ffe66b}
+  .kart small{color:#8aa}
+  .kart p{margin:6px 0 0}
+  code{background:#16202c;padding:1px 6px;border-radius:5px}
+  .uyari{border:1px solid #a33;border-radius:12px;padding:10px 16px;color:#ffb4b4}
+  footer{margin-top:40px;text-align:center;color:#667;font-size:14px}
+  .kartlar .kart{margin:0}
+  .kartlar{display:grid;gap:12px;margin:12px 0}
+  @media (min-width:900px){
+    main{max-width:1040px}
+    .kartlar{grid-template-columns:1fr 1fr}
+  }
+</style>
+</head>
+<body>
+<main>
+  <img src="data:image/png;base64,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" alt="TroonistOS" width="520" height="130">
+  <h1>Hata Yardımı</h1>
+  <p>TroonistOS'un çöktüyse, ekrandaki <b>Hata Kodu</b>nu aşağıda bul.</p>
+
+  <h2>Ne yapmalıyım?</h2>
+  <ol>
+    <li><code>ENTER</code> tuşuna bas, TroonistOS yeniden başlar.</li>
+    <li>Hata bir programı açınca oluyorsa o programı sil: <code>kaldır programadı</code></li>
+    <li>Yine oluyorsa hata kodunu ve ne yaptığını not et.</li>
+  </ol>
+
+  <h2>Hata kodları</h2>
+  <div class="kartlar">
+  <div class="kart"><b>TX10000000</b><p>Sistem Aşırı zorlandı ki kullanılamayacak hale geldi. Sistemi dolduran işlemden dolayı bilgisayar çöker</p></div>
+  <div class="kart"><b>TX90000000</b><p>Cpu yada RAM tükendi.</p></div>
+  <div class="kart"><b>T800000000</b><p>Sistemi bir program durdurdu</p></div>
+  <div class="kart"><b>TX73000000</b><p>Sistemin kullanıldığı hafıza, Bilgisayar çalışırken söküldü</p></div>
+  <div class="kart"><b>TX73400000</b><p>Sistemin bileşeni (Cpu. RAM VB.) söküldüğü için sistem çöker Not: Sistem çalışırken anakartın kabloları, GPU,PSU söküldüyse görüntü gelmez. Dikkat: Bilgisayar kapalıyken bu işlemi yaparken dikkatli olun!</p></div>
+  <div class="kart"><b>TX73487642</b><p>Bilinmeyen bir neden</p></div>
+  </div>
+  <p class="uyari">⚠️ Bilgisayar açıkken asla parça ya da kablo sökme. Önce kapat ve fişini çek.</p>
+
+  <footer>TroonistOS by Frdji</footer>
+</main>
+</body>
+</html>
