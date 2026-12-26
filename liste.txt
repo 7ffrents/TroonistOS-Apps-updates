@@ -1,0 +1,2 @@
+trop 1.0 Renkli tus programi
+termian 1.0 Koyu mavi terminal
