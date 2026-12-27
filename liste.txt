@@ -1,3 +1,5 @@
 trop 3.0 Masaustu
 termian 1.0 Koyu mavi terminal
 beatblock 1.0 Sesli kup hafiza oyunu
+tgrx 0.2 Ikinci masaustu (Etkinlikler gorunumu)
+desquiet 1.0 Masaustu secici
