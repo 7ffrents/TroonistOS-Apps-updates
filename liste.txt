@@ -4,4 +4,4 @@ beatblock 1.0 Sesli kup hafiza oyunu
 tgrx 0.3 Ikinci masaustu (Etkinlikler gorunumu)
 desquiet 1.0 Masaustu secici
 pcde 1.1 Ucuncu masaustu (ust panel, 4 calisma alani)
-thgr 1.1 Dorduncu masaustu (gorev cubugu ve Baslat menusu)
+thgr 1.2 Dorduncu masaustu (gorev cubugu ve Baslat menusu)
