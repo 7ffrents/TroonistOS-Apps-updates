@@ -1,7 +1,7 @@
-trop 3.3 Masaustu
+trop 3.4 Masaustu
 termian 1.0 Koyu mavi terminal
 beatblock 1.0 Sesli kup hafiza oyunu
-tgrx 0.5 Ikinci masaustu (Etkinlikler gorunumu)
+tgrx 0.6 Ikinci masaustu (Etkinlikler gorunumu)
 desquiet 1.0 Masaustu secici
-pcde 1.3 Ucuncu masaustu (ust panel, 4 calisma alani)
-thgr 1.4 Dorduncu masaustu (gorev cubugu ve Baslat menusu)
+pcde 1.4 Ucuncu masaustu (ust panel, 4 calisma alani)
+thgr 1.5 Dorduncu masaustu (gorev cubugu ve Baslat menusu)
