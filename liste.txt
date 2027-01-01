@@ -1,7 +1,8 @@
-trop 3.5 Masaustu
+trop 3.6 Masaustu
 termian 1.0 Koyu mavi terminal
 beatblock 1.0 Sesli kup hafiza oyunu
-tgrx 0.7 Ikinci masaustu (Etkinlikler gorunumu)
+tgrx 0.8 Ikinci masaustu (Etkinlikler gorunumu)
 desquiet 1.0 Masaustu secici
-pcde 1.5 Ucuncu masaustu (ust panel, 4 calisma alani)
-thgr 1.6 Dorduncu masaustu (gorev cubugu ve Baslat menusu)
+pcde 1.6 Ucuncu masaustu (ust panel, 4 calisma alani)
+thgr 1.7 Dorduncu masaustu (gorev cubugu ve Baslat menusu)
+whatsapp 1.0 WhatsApp (web.whatsapp.com)
